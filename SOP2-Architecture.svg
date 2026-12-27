@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 880" width="1280" height="880" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1e1050"/>
+    </linearGradient>
+    <linearGradient id="pub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#059669" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="priv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="alb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="nat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="ec2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="igw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="ssm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <linearGradient id="iam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="user" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="aPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c084fc"/>
+    </marker>
+    <marker id="aPink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f472b6"/>
+    </marker>
+  
+    <linearGradient id="rds" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+    <linearGradient id="rds2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="s3g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
+    <linearGradient id="cwg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#be185d"/></linearGradient>
+    <linearGradient id="snsg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="epg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+    <marker id="aGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4ade80"/></marker>
+    <marker id="aRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fb7185"/></marker>
+    <marker id="aTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2dd4bf"/></marker>
+  </defs>
+  <rect width="1280" height="880" fill="url(#bg)"/>
+  <text x="640" y="44" text-anchor="middle" font-size="26" font-weight="800" fill="#ffffff">Database, Storage and Monitoring on AWS</text>
+  <text x="640" y="70" text-anchor="middle" font-size="14" font-weight="400" fill="#a5b4fc">SOP 2 · Multi-AZ MySQL · private S3 via gateway endpoint · CloudWatch alarms → SNS email</text>
+
+  <!-- Region -->
+  <rect x="220" y="92" width="1035" height="712" rx="18" fill="none" stroke="#ff9900" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="236" y="80" width="196" height="26" rx="13" fill="#ff9900"/>
+  <text x="334" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">AWS Cloud · us-east-1</text>
+
+  <!-- VPC -->
+  <rect x="262" y="140" width="762" height="645" rx="16" fill="#22d3ee" fill-opacity="0.05" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="280" y="128" width="210" height="26" rx="13" fill="#0e7490"/>
+  <text x="385" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#ecfeff">MyVPC · 10.0.0.0/16</text>
+
+  <!-- AZs -->
+  <rect x="320" y="175" width="335" height="595" rx="14" fill="none" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="487" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#cbd5e1">Availability Zone · us-east-1a</text>
+  <rect x="672" y="175" width="335" height="595" rx="14" fill="none" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="839" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#cbd5e1">Availability Zone · us-east-1b</text>
+
+  <!-- Public subnets -->
+  <rect x="335" y="210" width="305" height="150" rx="12" fill="url(#pub)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="350" y="232" text-anchor="start" font-size="13" font-weight="700" fill="#6ee7b7">PubSubnet1 · 10.0.0.0/20</text>
+  <rect x="687" y="210" width="305" height="150" rx="12" fill="url(#pub)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="702" y="232" text-anchor="start" font-size="13" font-weight="700" fill="#6ee7b7">PubSubnet2 · 10.0.16.0/20</text>
+  <text x="977" y="252" text-anchor="end" font-size="11" font-weight="400" fill="#a7f3d0">route: myroutes → IGW</text>
+
+  <!-- Private subnets -->
+  <rect x="335" y="380" width="305" height="375" rx="12" fill="url(#priv)" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="350" y="743" text-anchor="start" font-size="13" font-weight="700" fill="#93c5fd">PrivSubnet1 · 10.0.128.0/20</text>
+  <rect x="687" y="380" width="305" height="375" rx="12" fill="url(#priv)" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="702" y="743" text-anchor="start" font-size="13" font-weight="700" fill="#93c5fd">PrivSubnet2 · 10.0.144.0/20</text>
+  <text x="702" y="400" text-anchor="start" font-size="11" font-weight="400" fill="#bfdbfe">route: privroutes → NAT · S3 prefix list → endpoint</text>
+
+  <!-- NAT -->
+  <rect x="470" y="270" width="150" height="62" rx="12" fill="url(#nat)" filter="url(#shadow)"/>
+  <text x="545" y="297" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">NAT Gateway</text>
+  <text x="545" y="316" text-anchor="middle" font-size="11" font-weight="400" fill="#fff7ed">zonal · Elastic IP</text>
+
+  <!-- IGW -->
+  <rect x="232" y="270" width="62" height="62" rx="31" fill="url(#igw)" filter="url(#glow)"/>
+  <text x="263" y="306" text-anchor="middle" font-size="13" font-weight="800" fill="#082f49">IGW</text>
+  <rect x="223" y="342" width="80" height="18" rx="9" fill="#0b1026"/><text x="263" y="355" text-anchor="middle" font-size="10" font-weight="400" fill="#67e8f9">MyIntGateway</text>
+
+  <!-- testpc -->
+  <rect x="355" y="430" width="170" height="100" rx="14" fill="url(#ec2)" filter="url(#shadow)"/>
+  <text x="440" y="462" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">EC2 · testpc</text>
+  <text x="440" y="482" text-anchor="middle" font-size="12" font-weight="400" fill="#fff7ed">web tier · Web-SG</text>
+  <text x="440" y="500" text-anchor="middle" font-size="11" font-weight="400" fill="#ffedd5">no public IP</text>
+  <text x="440" y="518" text-anchor="middle" font-size="11" font-weight="400" fill="#ffedd5">EC2Role</text>
+
+  <!-- RDS primary / standby -->
+  <rect x="390" y="610" width="230" height="104" rx="14" fill="url(#rds)" filter="url(#shadow)"/>
+  <text x="505" y="640" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">RDS MySQL · primary</text>
+  <text x="505" y="660" text-anchor="middle" font-size="12" font-weight="400" fill="#e0e7ff">lab-mysql · db.t3.micro</text>
+  <text x="505" y="678" text-anchor="middle" font-size="11" font-weight="400" fill="#c7d2fe">DB-SG · encrypted (aws/rds)</text>
+  <text x="505" y="696" text-anchor="middle" font-size="11" font-weight="400" fill="#c7d2fe">public access: off</text>
+  <rect x="742" y="610" width="230" height="104" rx="14" fill="url(#rds2)" filter="url(#shadow)" stroke="#c7d2fe" stroke-dasharray="5 4"/>
+  <text x="857" y="640" text-anchor="middle" font-size="16" font-weight="800" fill="#ffffff">RDS MySQL · standby</text>
+  <text x="857" y="660" text-anchor="middle" font-size="12" font-weight="400" fill="#e0e7ff">synchronous copy</text>
+  <text x="857" y="678" text-anchor="middle" font-size="11" font-weight="400" fill="#c7d2fe">takes over on failover</text>
+  <text x="857" y="696" text-anchor="middle" font-size="11" font-weight="400" fill="#c7d2fe">(~1 min, same endpoint)</text>
+
+  <!-- DB subnet group label -->
+  <rect x="540" y="580" width="280" height="22" rx="11" fill="#312e81"/>
+  <text x="680" y="595" text-anchor="middle" font-size="11" font-weight="700" fill="#e0e7ff">DB subnet group: PrivSubnet1 + PrivSubnet2</text>
+
+  <!-- S3 endpoint -->
+  <rect x="742" y="440" width="230" height="56" rx="14" fill="url(#epg)" filter="url(#shadow)"/>
+  <text x="857" y="464" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">S3 Gateway Endpoint</text>
+  <text x="857" y="482" text-anchor="middle" font-size="11" font-weight="400" fill="#ccfbf1">free · traffic stays on AWS</text>
+
+  <!-- Left column -->
+  <rect x="35" y="420" width="170" height="78" rx="14" fill="url(#ssm)" filter="url(#shadow)"/>
+  <text x="120" y="449" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">Systems Manager</text>
+  <text x="120" y="468" text-anchor="middle" font-size="12" font-weight="400" fill="#f3e8ff">Session Manager</text>
+  <text x="120" y="485" text-anchor="middle" font-size="11" font-weight="400" fill="#e9d5ff">no SSH · no open ports</text>
+  <rect x="35" y="540" width="170" height="84" rx="14" fill="url(#iam)" filter="url(#shadow)"/>
+  <text x="120" y="566" text-anchor="middle" font-size="14" font-weight="800" fill="#1c1917">IAM role · EC2Role</text>
+  <text x="120" y="585" text-anchor="middle" font-size="11" font-weight="400" fill="#292524">SSM core +</text>
+  <text x="120" y="600" text-anchor="middle" font-size="11" font-weight="400" fill="#292524">S3: this bucket only</text>
+  <text x="120" y="615" text-anchor="middle" font-size="10" font-weight="400" fill="#292524">ListAllMyBuckets denied</text>
+
+  <!-- Right column -->
+  <rect x="1045" y="425" width="190" height="86" rx="14" fill="url(#s3g)" filter="url(#shadow)"/>
+  <text x="1140" y="453" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">S3 Bucket</text>
+  <text x="1140" y="472" text-anchor="middle" font-size="11" font-weight="400" fill="#dcfce7">block public access: on</text>
+  <text x="1140" y="488" text-anchor="middle" font-size="11" font-weight="400" fill="#dcfce7">versioning on · SSE-S3</text>
+  <text x="1140" y="503" text-anchor="middle" font-size="11" font-weight="400" fill="#dcfce7">static files</text>
+  <rect x="1045" y="560" width="190" height="86" rx="14" fill="url(#cwg)" filter="url(#shadow)"/>
+  <text x="1140" y="587" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">CloudWatch</text>
+  <text x="1140" y="606" text-anchor="middle" font-size="11" font-weight="400" fill="#fce7f3">RDS-High-CPU (&gt; 80%)</text>
+  <text x="1140" y="622" text-anchor="middle" font-size="11" font-weight="400" fill="#fce7f3">testpc-StatusCheck</text>
+  <text x="1140" y="638" text-anchor="middle" font-size="11" font-weight="400" fill="#fce7f3">lab-dashboard</text>
+  <rect x="1045" y="676" width="190" height="62" rx="14" fill="url(#snsg)" filter="url(#shadow)"/>
+  <text x="1140" y="702" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">SNS · lab-alerts</text>
+  <text x="1140" y="721" text-anchor="middle" font-size="11" font-weight="400" fill="#ffe4e6">Standard topic</text>
+  <rect x="1065" y="758" width="150" height="32" rx="16" fill="#0b1026" stroke="#fb7185"/>
+  <text x="1140" y="779" text-anchor="middle" font-size="13" font-weight="700" fill="#fecdd3">✉ email alert</text>
+
+  <!-- Arrows -->
+  <path d="M440,532 L440,606" stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#aBlue)"/>
+  <text x="448" y="566" text-anchor="start" font-size="11" font-weight="400" fill="#7dd3fc">MySQL 3306</text>
+  <text x="448" y="580" text-anchor="start" font-size="11" font-weight="400" fill="#7dd3fc">Web-SG → DB-SG</text>
+  <path d="M622,650 L738,650" stroke="#4ade80" stroke-width="3" fill="none" marker-end="url(#aGreen)"/>
+  <path d="M738,676 L626,676" stroke="#4ade80" stroke-width="2" stroke-dasharray="4 4" fill="none" marker-end="url(#aGreen)"/>
+  <text x="680" y="642" text-anchor="middle" font-size="10" font-weight="400" fill="#86efac">replication</text>
+  <text x="680" y="692" text-anchor="middle" font-size="10" font-weight="400" fill="#86efac">failover</text>
+  <path d="M527,468 L738,468" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#aTeal)"/>
+  <text x="632" y="460" text-anchor="middle" font-size="10" font-weight="400" fill="#5eead4">S3 traffic (prefix-list route)</text>
+  <path d="M974,468 L1041,468" stroke="#2dd4bf" stroke-width="3" fill="none" marker-end="url(#aTeal)"/>
+  <path d="M500,428 L500,336" stroke="#fb923c" stroke-width="3" fill="none" marker-end="url(#aOrange)"/>
+  <text x="508" y="392" text-anchor="start" font-size="10" font-weight="400" fill="#fdba74">packages · SSM</text>
+  <path d="M468,301 L298,301" stroke="#fb923c" stroke-width="3" fill="none" marker-end="url(#aOrange)"/>
+  <path d="M207,459 L351,470" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#aPurple)"/>
+  <text x="262" y="446" text-anchor="middle" font-size="10" font-weight="400" fill="#d8b4fe">:443 out</text>
+  <path d="M207,582 L300,582 L300,515 L351,515" stroke="#facc15" stroke-width="2" stroke-dasharray="3 4" fill="none"/>
+  <path d="M974,630 L1041,610" stroke="#fb7185" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#aRed)"/>
+  <path d="M440,428 L440,415 L1010,415 L1010,590 L1041,590" stroke="#fb7185" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#aRed)"/>
+  <text x="1012" y="408" text-anchor="end" font-size="10" font-weight="400" fill="#fda4af">metrics</text>
+  <path d="M1140,648 L1140,672" stroke="#fb7185" stroke-width="2.5" fill="none" marker-end="url(#aRed)"/>
+  <path d="M1140,740 L1140,754" stroke="#fb7185" stroke-width="2.5" fill="none" marker-end="url(#aRed)"/>
+
+  <!-- Legend -->
+  <rect x="220" y="818" width="1035" height="44" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+  <line x1="240" y1="840" x2="275" y2="840" stroke="#38bdf8" stroke-width="3"/><text x="282" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">Database 3306</text>
+  <line x1="390" y1="840" x2="425" y2="840" stroke="#4ade80" stroke-width="3"/><text x="432" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">Replication / failover</text>
+  <line x1="585" y1="840" x2="620" y2="840" stroke="#2dd4bf" stroke-width="3"/><text x="627" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">S3 via endpoint</text>
+  <line x1="745" y1="840" x2="780" y2="840" stroke="#fb923c" stroke-width="3"/><text x="787" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">Outbound via NAT</text>
+  <line x1="915" y1="840" x2="950" y2="840" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/><text x="957" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">Admin (SSM)</text>
+  <line x1="1060" y1="840" x2="1095" y2="840" stroke="#fb7185" stroke-width="2" stroke-dasharray="6 4"/><text x="1102" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#e2e8f0">Metrics → alert</text>
+</svg>
